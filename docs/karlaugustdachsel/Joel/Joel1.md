@@ -2,7 +2,7 @@
 icon: lucide/file-text
 ---
 
-# Joel 1
+# Joël 1
 
 AANKONDIGING VAN GODS STRAFFEN AAN DE JODEN.
 
