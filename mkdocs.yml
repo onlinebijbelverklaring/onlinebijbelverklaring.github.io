@@ -2425,11 +2425,11 @@ nav:
   #      -   Micha 5: karlaugustdachsel/Micha/Micha5.md
   #      -   Micha 6: karlaugustdachsel/Micha/Micha6.md
   #      -   Micha 7: karlaugustdachsel/Micha/Micha7.md
-#      -   Nahum:
-  #      -   Nahum: karlaugustdachsel/Nahum.md
-  #      -   Nahum 1: karlaugustdachsel/Nahum/Nahum1.md
-  #      -   Nahum 2: karlaugustdachsel/Nahum/Nahum2.md
-  #      -   Nahum 3: karlaugustdachsel/Nahum/Nahum3.md
+      - Nahum:
+        - Nahum: karlaugustdachsel/Nahum/index.md
+        - Nahum 1: karlaugustdachsel/Nahum/Nahum1.md
+        - Nahum 2: karlaugustdachsel/Nahum/Nahum2.md
+        - Nahum 3: karlaugustdachsel/Nahum/Nahum3.md
       - Hábakuk:
         - Hábakuk: karlaugustdachsel/Habakuk/index.md
         - Hábakuk 1: karlaugustdachsel/Habakuk/Habakuk1.md
