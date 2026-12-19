@@ -2,9 +2,9 @@
 icon: lucide/book
 ---
 
-# Joel
+# Joël
 
-## DE PROFEET JOEL
+## DE PROFEET JOËL
 
 Het Boek der Profetieën van Joël, den zoon van Pethuël, bevat voorspellingen, die betrekking hebben op het Rijk van Juda.
 
