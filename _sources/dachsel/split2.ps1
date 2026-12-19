@@ -1,7 +1,7 @@
 # Define your parameters
-$filePath = "Nahum.txt" # Path to your huge text file
+$filePath = "Obadja.txt" # Path to your huge text file
 $delimiter = "--HOOFDSTUK--" # Your delimiter
-$baseOutputPath = "Nahum" # Base path and filename for output files
+$baseOutputPath = "Obadja" # Base path and filename for output files
 
 # Initialize variables
 $fileCounter = 0

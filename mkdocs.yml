@@ -2407,9 +2407,9 @@ nav:
   #      -   Amos 7: karlaugustdachsel/Amos/Amos7.md
   #      -   Amos 8: karlaugustdachsel/Amos/Amos8.md
   #      -   Amos 9: karlaugustdachsel/Amos/Amos9.md
-#      -   Obadja:
-  #      -   Obadja: karlaugustdachsel/Obadja.md
-  #      -   Obadja 1: karlaugustdachsel/Obadja/Obadja1.md
+      - Obadja:
+        - Obadja: karlaugustdachsel/Obadja/index.md
+        - Obadja 1: karlaugustdachsel/Obadja/Obadja.md
       - Jona:
         - Jona: karlaugustdachsel/Jona/index.md
         - Jona 1: karlaugustdachsel/Jona/Jona1.md
